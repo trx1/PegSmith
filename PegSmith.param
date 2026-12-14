@@ -1,0 +1,220 @@
+{
+  "Holder_Width": {
+    "type": "number",
+    "label": "Holder Width (mm)",
+    "group": "Holder Size",
+    "description": "Internal width of the holder opening.",
+    "min": 1,
+    "max": 200,
+    "step": 0.1
+  },
+  "Holder_Depth": {
+    "type": "number",
+    "label": "Holder Depth (mm)",
+    "group": "Holder Size",
+    "description": "Internal depth of the holder opening.",
+    "min": 1,
+    "max": 200,
+    "step": 0.1
+  },
+  "Holder_Height": {
+    "type": "number",
+    "label": "Holder Height (mm)",
+    "group": "Holder Size",
+    "description": "Total height of the holder.",
+    "min": 1,
+    "max": 200,
+    "step": 0.1
+  },
+  "Strict_Holder_Height": {
+    "type": "boolean",
+    "label": "Strict Holder Height",
+    "group": "Holder Size",
+    "description": "Prevents the model from exceeding the specified holder height."
+  },
+
+  "Holder_Count_Wide": {
+    "type": "number",
+    "label": "Holders Wide",
+    "group": "Holder Counts",
+    "description": "Number of holders arranged horizontally.",
+    "min": 0,
+    "max": 50,
+    "step": 1
+  },
+  "Holder_Count_Deep": {
+    "type": "number",
+    "label": "Holders Deep",
+    "group": "Holder Counts",
+    "description": "Number of holders extending outward from the pegboard.",
+    "min": 1,
+    "max": 25,
+    "step": 1
+  },
+
+  "Corner_Radius": {
+    "type": "number",
+    "label": "Corner Radius (mm)",
+    "group": "Holder Modifiers",
+    "description": "Roundness of the holder's internal corners.",
+    "min": 0,
+    "max": 50,
+    "step": 0.1
+  },
+  "Bottom_Thickness": {
+    "type": "number",
+    "label": "Bottom Thickness (mm)",
+    "group": "Holder Modifiers",
+    "description": "Thickness of the bottom wall. Set to 0 for an open bottom.",
+    "min": 0,
+    "max": 20,
+    "step": 0.1
+  },
+  "Taper_Angle": {
+    "type": "number",
+    "label": "Taper Angle (deg)",
+    "group": "Holder Modifiers",
+    "description": "Angle that tapers the hole inward from the top.",
+    "min": 0,
+    "max": 89,
+    "step": 1
+  },
+  "Hole_Below_Taper": {
+    "type": "boolean",
+    "label": "Hole Below Taper",
+    "group": "Holder Modifiers",
+    "description": "Opens the holder below the taper when no bottom thickness is used."
+  },
+  "Lower_Holder_Hole_Diameter": {
+    "type": "number",
+    "label": "Lower Hole Diameter (mm)",
+    "group": "Holder Modifiers",
+    "description": "Width of the lower opening when using a tapered design.",
+    "min": 0,
+    "max": 200,
+    "step": 0.1
+  },
+  "Lower_Holder_Hole_Height_Minimum": {
+    "type": "number",
+    "label": "Lower Hole Min Height (mm)",
+    "group": "Holder Modifiers",
+    "description": "Minimum height of the lower hole area below the taper.",
+    "min": 0,
+    "max": 200,
+    "step": 0.1
+  },
+  "holder_front_slot_width": {
+    "type": "number",
+    "label": "Front Slot Width (%)",
+    "group": "Holder Modifiers",
+    "description": "Percentage of the front cutout for cables or side‑loading tools.",
+    "min": 0,
+    "max": 100,
+    "step": 1
+  },
+
+  "holder_spacing_x": {
+    "type": "number",
+    "label": "Spacing X (mm)",
+    "group": "Positioning",
+    "description": "Horizontal spacing between holders.",
+    "min": 0,
+    "max": 100,
+    "step": 0.1
+  },
+  "holder_spacing_y": {
+    "type": "number",
+    "label": "Spacing Y (mm)",
+    "group": "Positioning",
+    "description": "Outward spacing between holder rows.",
+    "min": 0,
+    "max": 100,
+    "step": 0.1
+  },
+  "Offset_From_Pegboard": {
+    "type": "number",
+    "label": "Offset From Pegboard (mm)",
+    "group": "Positioning",
+    "description": "Moves the entire holder away from the pegboard surface.",
+    "min": 0,
+    "max": 100,
+    "step": 0.1
+  },
+  "Step_Offset_Amount": {
+    "type": "number",
+    "label": "Row Step Offset (mm)",
+    "group": "Positioning",
+    "description": "Vertical step between each outward row of holders.",
+    "min": 0,
+    "max": 100,
+    "step": 0.1
+  },
+  "Offset_Holder_Rows": {
+    "type": "boolean",
+    "label": "Offset Holder Rows",
+    "group": "Positioning",
+    "description": "Offsets every other row for better visibility."
+  },
+  "Holder_Angle": {
+    "type": "number",
+    "label": "Holder Angle (deg)",
+    "group": "Positioning",
+    "description": "Tilts the holder to improve visibility or prevent sliding.",
+    "min": -45,
+    "max": 80,
+    "step": 1
+  },
+
+  "Wall_Thickness": {
+    "type": "number",
+    "label": "Wall Thickness (mm)",
+    "group": "Strength",
+    "description": "Thickness of the holder walls.",
+    "min": 0.5,
+    "max": 10,
+    "step": 0.05
+  },
+  "Strength_Factor_Percent": {
+    "type": "number",
+    "label": "Strength Factor (%)",
+    "group": "Strength",
+    "description": "Adds reinforcement to the holder structure.",
+    "min": 0,
+    "max": 100,
+    "step": 1
+  },
+  "Full_Array_Of_Pins": {
+    "type": "boolean",
+    "label": "Full Array of Pins",
+    "group": "Strength",
+    "description": "Adds pins for every pegboard hole instead of only top and bottom rows."
+  },
+
+  "hole_spacing": {
+    "type": "number",
+    "label": "Pegboard Hole Spacing (mm)",
+    "group": "Pegboard Info",
+    "description": "Distance between pegboard holes (standard is 25.4 mm).",
+    "min": 10,
+    "max": 50,
+    "step": 0.01
+  },
+  "Peg_Size": {
+    "type": "number",
+    "label": "Peg Diameter (mm)",
+    "group": "Pegboard Info",
+    "description": "Diameter of the pegs that fit into the pegboard.",
+    "min": 3,
+    "max": 8.4,
+    "step": 0.1
+  },
+  "Pegboard_Thickness": {
+    "type": "number",
+    "label": "Pegboard Thickness (mm)",
+    "group": "Pegboard Info",
+    "description": "Thickness of the pegboard material.",
+    "min": 1,
+    "max": 20,
+    "step": 0.01
+  }
+}
